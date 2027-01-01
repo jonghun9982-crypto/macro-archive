@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#221519"/><text x="16" y="23" font-size="19" text-anchor="middle" font-family="serif" font-weight="700" fill="#e8a33d">거</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs>
+<radialGradient id="bgGlow" cx="50%" cy="42%" r="70%">
+  <stop offset="0" stop-color="#2e1c22"/><stop offset="0.6" stop-color="#201418"/><stop offset="1" stop-color="#1a1114"/>
+</radialGradient>
+<radialGradient id="globeA" cx="38%" cy="32%" r="75%">
+  <stop offset="0" stop-color="#f7cf8c"/><stop offset="0.55" stop-color="#e8a33d"/><stop offset="1" stop-color="#c9832a"/>
+</radialGradient>
+<radialGradient id="coin" cx="35%" cy="30%" r="75%">
+  <stop offset="0" stop-color="#fbe0ae"/><stop offset="0.6" stop-color="#e8a33d"/><stop offset="1" stop-color="#d08a2c"/>
+</radialGradient>
+<radialGradient id="coinC" cx="35%" cy="30%" r="75%">
+  <stop offset="0" stop-color="#efa27c"/><stop offset="0.6" stop-color="#c8744a"/><stop offset="1" stop-color="#a3562f"/>
+</radialGradient>
+<clipPath id="clipGlobeA"><circle cx="256" cy="256" r="112"/></clipPath>
+</defs><rect width="512" height="512" fill="#1a1114"/><ellipse cx="256" cy="256" rx="222" ry="66" transform="rotate(-20 256 256)" fill="none" stroke="#e8a33d" stroke-width="13" opacity="1"/><circle cx="256" cy="256" r="124" fill="#241519" stroke="#c8744a" stroke-width="12"/><clipPath id="clipC"><circle cx="256" cy="256" r="119"/></clipPath><g clip-path="url(#clipC)"><g transform="rotate(-20 256 256)"><ellipse cx="256" cy="256" rx="62.0" ry="124" fill="none" stroke="#c8744a" stroke-width="9"/><line x1="256" y1="132" x2="256" y2="380" stroke="#c8744a" stroke-width="9"/><ellipse cx="256" cy="194.00" rx="124" ry="36.30" fill="none" stroke="#c8744a" stroke-width="9"/><ellipse cx="256" cy="318.00" rx="124" ry="36.30" fill="none" stroke="#c8744a" stroke-width="9"/><line x1="132" y1="256" x2="380" y2="256" stroke="#e8a33d" stroke-width="13"/></g></g><circle cx="378.81" cy="159.10" r="58" fill="#1a1114"/><circle cx="378.81" cy="159.10" r="50" fill="#e8a33d"/><path d="M596 -182H712V-18C1030 -1 1216 162 1216 414C1216 656 1030 782 782 838L712 856V1214C827 1198 898 1133 908 1034H1196C1192 1276 1003 1448 712 1466V1630H596V1466C313 1444 112 1276 112 1030C112 818 262 696 506 636L596 614V236C465 251 375 324 366 452H74C82 160 281 -1 596 -18ZM420 1050C422 1132 483 1195 596 1212V886C497 914 418 962 420 1050ZM712 236V586C840 548 912 502 912 414C912 320 835 252 712 236Z" fill="#1a1114" transform="translate(378.81 160.10) scale(0.03366 -0.03366) translate(-645.00 -724.00)"/></svg>
