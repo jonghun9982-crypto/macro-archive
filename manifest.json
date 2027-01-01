@@ -1,0 +1,14 @@
+{
+  "name": "거시경제 아카이브",
+  "short_name": "거시경제 아카이브",
+  "description": "시총 Top50 통합 모닝 리포트를 날짜별로 다시 보는 기록",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a1114",
+  "theme_color": "#1a1114",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
